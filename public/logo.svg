@@ -1,0 +1,30 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#34a375;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a825d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#grad1)"/>
+  
+  <!-- Musical Staff Lines (Subtle) -->
+  <g stroke="white" stroke-width="4" opacity="0.2">
+    <line x1="100" y1="180" x2="412" y2="180" />
+    <line x1="100" y1="220" x2="412" y2="220" />
+    <line x1="100" y1="260" x2="412" y2="260" />
+    <line x1="100" y1="300" x2="412" y2="300" />
+    <line x1="100" y1="340" x2="412" y2="340" />
+  </g>
+
+  <!-- Quill Pen combined with Musical Note -->
+  <g fill="white">
+    <!-- Note Head / Nib Base -->
+    <path d="M210 360 C210 393 183 420 150 420 C117 420 90 393 90 360 C90 327 117 300 150 300 C165 300 178 305 188 314 L188 120 C188 100 204 84 224 84 L380 84 C400 84 416 100 416 120 L416 160 C416 180 400 196 380 196 L228 196 L228 360 Z" />
+    
+    <!-- Pen Nib Detail -->
+    <path d="M150 300 L180 250 L200 270 L150 300" fill="#2a825d" opacity="0.5"/>
+    
+    <!-- Quill Feather Accents -->
+    <path d="M416 120 C440 120 460 150 460 200 C460 250 430 280 380 280 L350 280 L416 120 Z" opacity="0.8" />
+  </g>
+</svg>
